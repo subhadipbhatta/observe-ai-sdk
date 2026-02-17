@@ -1,0 +1,22 @@
+Metadata-Version: 2.1
+Name: observe-ai-sdk
+Version: 1.1.0
+Summary: Professional LLM Observability Platform with Interactive HTML Reports
+Author: Observe.AI Team
+Author-email: support@observe.ai
+License: MIT
+Platform: UNKNOWN
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Programming Language :: Python :: 3.14
+Requires-Python: >=3.8
+
+Professional LLM Observability Platform with Interactive HTML Reports and Real-time Analytics

@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Usage Report - Test Automation Framework</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 2rem; border-radius: 10px; margin-bottom: 2rem; text-align: center; }
+        .header h1 { font-size: 2.5em; margin-bottom: 0.5rem; }
+        .header p { font-size: 1.2em; opacity: 0.9; }
+        .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
+        .metric-card { background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .metric-card h3 { color: #667eea; margin-bottom: 1rem; font-size: 1.3em; }
+        .metric-value { font-size: 2.5em; font-weight: bold; color: #2c3e50; margin-bottom: 0.5rem; }
+        .metric-label { color: #7f8c8d; text-transform: uppercase; font-size: 0.9em; letter-spacing: 1px; }
+        .cost-highlight { color: #27ae60; font-size: 3em; }
+        .agent-details { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+        .agent-row { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #ecf0f1; }
+        .agent-row:last-child { border-bottom: none; }
+        .agent-name { font-weight: bold; color: #2c3e50; }
+        .agent-stats { display: flex; gap: 2rem; }
+        .stat { text-align: center; }
+        .stat-value { font-weight: bold; color: #667eea; }
+        .stat-label { font-size: 0.8em; color: #7f8c8d; }
+        .recommendations { background: #e8f5e8; border-left: 5px solid #27ae60; padding: 1.5rem; border-radius: 5px; margin-bottom: 2rem; }
+        .recommendations h3 { color: #27ae60; margin-bottom: 1rem; }
+        .recommendations ul { list-style: none; }
+        .recommendations li { margin-bottom: 0.5rem; }
+        .cost-breakdown { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .cost-table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        .cost-table th, .cost-table td { padding: 1rem; text-align: left; border-bottom: 1px solid #ecf0f1; }
+        .cost-table th { background: #f8f9fa; color: #2c3e50; font-weight: bold; }
+        .footer { text-align: center; margin-top: 2rem; color: #7f8c8d; }
+        .timestamp { background: #34495e; color: white; padding: 0.5rem 1rem; border-radius: 5px; display: inline-block; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 Agent Usage Report</h1>
+            <p>Test Automation Framework Analytics with Observe.AI Integration</p>
+            <div class="timestamp">Generated: 2026-02-16 20:08:56</div>
+        </div>
+        
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3>💰 Total Cost</h3>
+                <div class="metric-value cost-highlight">$0.01</div>
+                <div class="metric-label">Current Session</div>
+            </div>
+            <div class="metric-card">
+                <h3>📊 Productivity Score</h3>
+                <div class="metric-value">27.1/100</div>
+                <div class="metric-label">Framework Efficiency</div>
+            </div>
+            <div class="metric-card">
+                <h3>🔧 Total Agent Calls</h3>
+                <div class="metric-value">4</div>
+                <div class="metric-label">Operations Executed</div>
+            </div>
+            <div class="metric-card">
+                <h3>⏱️ Session Duration</h3>
+                <div class="metric-value">0:00:00</div>
+                <div class="metric-label">Active Time</div>
+            </div>
+        </div>
+        
+        <div class="agent-details">
+            <h3>🤖 Agent Performance Breakdown</h3>
+            <div class="agent-row">
+                <div class="agent-name">Test Planner</div>
+                <div class="agent-stats">
+                    <div class="stat">
+                        <div class="stat-value">2</div>
+                        <div class="stat-label">Usage Count</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">1</div>
+                        <div class="stat-label">Pages Explored</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">15</div>
+                        <div class="stat-label">Elements Discovered</div>
+                    </div></div></div>
+            <div class="agent-row">
+                <div class="agent-name">Test Generator</div>
+                <div class="agent-stats">
+                    <div class="stat">
+                        <div class="stat-value">2</div>
+                        <div class="stat-label">Usage Count</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">1</div>
+                        <div class="stat-label">Tests Generated</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">45</div>
+                        <div class="stat-label">Code Lines Generated</div>
+                    </div></div></div>
+            <div class="agent-row">
+                <div class="agent-name">Mcp Server</div>
+                <div class="agent-stats"></div></div>
+        </div>
+        
+        <div class="cost-breakdown">
+            <h3>💰 Cost Analysis</h3>
+            <table class="cost-table">
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Value</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Current Session Cost</td>
+                        <td>$0.01</td>
+                        <td>Total LLM usage cost</td>
+                    </tr>
+                    <tr>
+                        <td>Estimated Monthly</td>
+                        <td>$0.3</td>
+                        <td>If current usage continues daily</td>
+                    </tr>
+                    <tr>
+                        <td>Cost per Agent Call</td>
+                        <td>$0.0025</td>
+                        <td>Average cost efficiency</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="recommendations">
+            <h3>💡 Recommendations & Insights</h3>
+            <ul><li>🎉 Great job utilizing the framework agents effectively!</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <p>Report generated by Test Automation Framework with Observe.AI Integration</p>
+            <p>Track your LLM costs and optimize agent usage for maximum efficiency</p>
+        </div>
+    </div>
+</body>
+</html>

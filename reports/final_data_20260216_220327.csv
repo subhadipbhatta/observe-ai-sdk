@@ -1,0 +1,13 @@
+=== LLM CALLS ===
+timestamp,model,message_count,response_length,cost_usd,duration
+2026-02-16T22:03:27.048143,gpt-4-turbo,2,183,0.0016225,1.4066696166992188e-05
+2026-02-16T22:03:27.048373,claude-3-opus,2,181,0.0037687499999999995,1.0013580322265625e-05
+2026-02-16T22:03:27.048522,gpt-3.5-turbo,2,179,0.000127,8.106231689453125e-06
+2026-02-16T22:03:27.048647,claude-3-sonnet,2,176,0.0007349999999999999,7.867813110351562e-06
+
+=== AGENT USAGE ===
+timestamp,agent_name,operation,duration
+2026-02-16T22:03:27.048767,web_test_automation,run_e2e_tests,42.5
+2026-02-16T22:03:27.048910,api_validation,endpoint_testing,18.3
+2026-02-16T22:03:27.049029,performance_analysis,load_testing,67.2
+2026-02-16T22:03:27.049122,security_audit,vulnerability_scan,35.8
